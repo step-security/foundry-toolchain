@@ -24,16 +24,16 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@actions/cache": "6.1.0",
-    "@actions/core": "3.0.1",
-    "@actions/github": "9.1.1",
-    "@actions/tool-cache": "4.0.0",
+    "@actions/cache": "^6.1.0",
+    "@actions/core": "^3.0.1",
+    "@actions/github": "^9.1.1",
+    "@actions/tool-cache": "^4.0.0",
     "axios": "^1.20.0"
   },
   "devDependencies": {
-    "@types/node": "26.6.5",
-    "@vercel/ncc": "0.45.0",
-    "prettier": "3.9.10",
+    "@types/node": "^26.6.5",
+    "@vercel/ncc": "^0.45.0",
+    "prettier": "^3.9.10",
     "typescript": "^7.0.2"
   },
   "homepage": "https://github.com/step-security/foundry-toolchain#readme",
