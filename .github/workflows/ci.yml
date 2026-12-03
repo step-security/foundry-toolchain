@@ -39,7 +39,6 @@ jobs:
               os: ubuntu-latest
               arch: x64
     permissions:
-      id-token: write
       contents: read
     steps:
       - name: Harden the runner (Audit all outbound calls)
@@ -96,7 +95,6 @@ jobs:
   match:
     runs-on: ubuntu-latest
     permissions:
-      id-token: write
       contents: read
     steps:
       - name: Harden the runner (Audit all outbound calls)
