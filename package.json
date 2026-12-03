@@ -1,5 +1,8 @@
 {
   "name": "@step-security/foundry-toolchain",
+  "private": true,
+  "author": "step-security",
+  "publisher": "step-security",
   "version": "1.5.0",
   "license": "SEE LICENSE IN LICENSE",
   "type": "module",
@@ -21,16 +24,28 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@actions/cache": "6.1.0",
-    "@actions/core": "3.0.1",
-    "@actions/github": "9.1.1",
-    "@actions/tool-cache": "4.0.0",
-    "axios": "^1.8.2"
+    "@actions/cache": "^6.1.0",
+    "@actions/core": "^3.0.1",
+    "@actions/github": "^9.1.1",
+    "@actions/tool-cache": "^4.0.0",
+    "axios": "^1.20.0"
   },
   "devDependencies": {
-    "@types/node": "^26.1.1",
-    "@vercel/ncc": "^0.44.1",
-    "prettier": "^3.9.5",
+    "@types/node": "^26.6.5",
+    "@vercel/ncc": "^0.45.0",
+    "prettier": "^3.9.10",
     "typescript": "^7.0.2"
+  },
+  "homepage": "https://github.com/step-security/foundry-toolchain#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/step-security/foundry-toolchain.git"
+  },
+  "bugs": {
+    "url": "https://github.com/step-security/foundry-toolchain/issues"
+  },
+  "engines": {
+    "node": ">=24",
+    "npm": ">=11"
   }
 }

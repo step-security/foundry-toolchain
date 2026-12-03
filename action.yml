@@ -1,4 +1,5 @@
 name: "foundry-toolchain"
+author: step-security
 description: "Install Foundry"
 branding:
   color: "gray-dark"
