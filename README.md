@@ -143,18 +143,3 @@ See the official
 [GitHub docs](https://docs.github.com/en/actions/using-workflows/workflow-commands-for-github-actions#adding-a-job-summary)
 for more information.
 
-### Building
-
-When opening a PR, you must build the action exactly following the below steps for CI to pass:
-
-Install [nvm](https://github.com/nvm-sh/nvm) and [pnpm](https://pnpm.io/).
-
-```console
-$ nvm install
-$ nvm use
-$ pnpm install --frozen-lockfile
-$ pnpm run typecheck
-$ pnpm run build
-```
-
-You **must** use the Node.js version `24.13.0` to build.
